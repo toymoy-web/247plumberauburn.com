@@ -1,0 +1,4 @@
+# No redirects needed. Cloudflare Pages resolves clean/extensionless URLs
+# and slug/index.html directory routing natively. Do not add .html -> clean
+# URL rewrite rules here — mixing 200-rewrites with 301s on the same paths
+# has caused ERR_TOO_MANY_REDIRECTS loops on prior sites in this network.
