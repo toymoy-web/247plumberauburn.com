@@ -152,6 +152,7 @@ footer .fnap p{color:var(--gray);margin-bottom:6px}
 .kick-block{margin-top:34px;display:block}
 .areas-4{grid-template-columns:repeat(4,1fr)}
 .lede-block{color:var(--gray);max-width:720px;margin-bottom:24px}
+.lede-after{margin-top:26px}
 
 .photoband{width:100%;overflow:hidden}
 .photoband-wrap{margin-bottom:40px}
@@ -276,3 +277,15 @@ footer .fnap p{color:var(--gray);margin-bottom:6px}
   footer .wrap{grid-template-columns:1fr}
   .why{grid-template-columns:1fr}
 }
+
+/* long-form spacing: global reset zeroes margins, restore rhythm for article copy */
+article p{margin:0 0 1.15em;line-height:1.75}
+article h2,article .h2-sub{margin:1.8em 0 .55em;line-height:1.25}
+article>h2:first-child,article>.h2-sub:first-child{margin-top:0}
+article h3{margin:1.4em 0 .4em}
+article ul,article ol{margin:0 0 1.15em;padding-left:1.4em}
+article li{margin-bottom:.4em;line-height:1.7}
+
+.locphoto{padding:32px 0 0}
+.locphoto .photoband{max-height:460px}
+@media(max-width:768px){.locphoto{padding:20px 0 0}}
