@@ -289,3 +289,8 @@ article li{margin-bottom:.4em;line-height:1.7}
 .locphoto{padding:32px 0 0}
 .locphoto .photoband{max-height:460px}
 @media(max-width:768px){.locphoto{padding:20px 0 0}}
+
+footer .social{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+footer .social-lbl{width:100%;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+footer .social a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:600;color:var(--navy);text-decoration:none;background:#fff}
+footer .social a:hover,footer .social a:focus{background:var(--navy);color:#fff}
