@@ -16,7 +16,7 @@
 <link href="/assets/main.css" rel="stylesheet"/>
 <link href="/assets/brand/favicon.ico" rel="icon" sizes="any"/>
 <link href="/assets/brand/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#1B2E4B" name="theme-color"/>
 <script type="application/ld+json">
 {
@@ -146,6 +146,26 @@
  ]
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch8-visual-fit">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .8rem}.service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid #fff;border-radius:.5rem;background:#3d384d;color:#fff;font:inherit;font-weight:750;line-height:1.25;text-decoration:none}.service-hero-early-call a:focus-visible{outline:3px solid currentColor;outline-offset:3px}}</style>
+<style id="batch8-readback">@media(max-width:768px){nav .navlinks:not(.open){visibility:hidden;box-shadow:none}nav .navlinks.open{visibility:visible}nav .hamburger{position:relative;z-index:61;min-width:44px;min-height:44px;align-items:center;justify-content:center}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -153,7 +173,7 @@
 <nav>
 <div class="wrap">
 <a class="logo" href="/">Auburn 24/7 <span>Plumbing</span></a>
-<button aria-expanded="false" aria-label="Open menu" class="hamburger"></button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 <div class="navlinks">
 <a href="/">Home</a>
 <div class="navdrop"><button aria-haspopup="true">Services <span class="caret">▾</span></button>
@@ -188,11 +208,28 @@
 <div>
 <div class="crumb"><a href="/">Home</a> / <a href="/plumbing-services/">Services</a> / Commercial Plumbing</div>
 <h1>Commercial Plumbing in Auburn, WA</h1>
+<div class="service-hero-early-call"><a href="tel:+12532755116">Call (253) 275-5116</a></div>
+<p class="service-hero-intake">When you call, tell us which part of your business is affected and where the plumber can get access.</p>
 <p>A plumbing problem at a business is a revenue problem, not just an inconvenience. We handle commercial fixtures, grease traps, and floor drains with an eye on getting you back open.</p>
 <div class="chips"><span class="chip">Property management welcome</span><span class="chip">Minimal downtime</span></div>
 </div>
 <div class="herocall"><div class="lbl">Commercial Line</div><div class="num">(253) 275-5116</div><a class="btn gold" href="tel:+12532755116">Call Now</a></div>
 </div></div>
+
+<section class="sec leadsmart-band"><div class="wrap">
+<section class="leadsmart-intake" id="leadsmart-intake-c0" aria-labelledby="leadsmart-intake-c0-title">
+<h2 id="leadsmart-intake-c0-title">Commercial plumbing by building and job</h2>
+<p>Call about a restaurant, hotel, office building, retail store, warehouse or multifamily property. Tell us if the work is commercial drain cleaning, a toilet or floor drain repair, a water heater repair or a sewer line repair. Give the affected floor or unit and any access or business-hour limits.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Plumbing problem at a business?</strong><p class="body-dispatch-text">Share the type of space, what has stopped working and when someone can give access.</p></div><a class="body-dispatch-call" href="tel:+12532755116">Call (253) 275-5116</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-c1" aria-labelledby="leadsmart-intake-c1-title">
+<h2 id="leadsmart-intake-c1-title">Grease trap cleaning and installation</h2>
+<p>Call about scheduled commercial grease-trap cleaning, repeated grease backup or installing an interceptor. Say whether the trap is indoors or outside and whether the kitchen already has an active backup. Clearing a kitchen drain, cleaning an interceptor and fitting a new one are separate jobs.</p>
+<p>Schier and Zurn are examples of commercial grease-interceptor brands. If the label is visible, give the brand and tell us whether the unit is indoors or outside and whether a drain is backing up now.</p>
+</section>
+</div></section>
 <section class="sec"><div class="wrap twocol">
 <div>
 <div class="kick">What We Service</div><h2 class="h2-sub">Beyond Residential Fixtures</h2>

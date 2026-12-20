@@ -16,7 +16,7 @@
 <link href="/assets/main.css" rel="stylesheet"/>
 <link href="/assets/brand/favicon.ico" rel="icon" sizes="any"/>
 <link href="/assets/brand/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#1B2E4B" name="theme-color"/>
 <script type="application/ld+json">
 {
@@ -130,6 +130,20 @@
  ]
 }
 </script>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch8-visual-fit">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .8rem}.service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid #fff;border-radius:.5rem;background:#3d384d;color:#fff;font:inherit;font-weight:750;line-height:1.25;text-decoration:none}.service-hero-early-call a:focus-visible{outline:3px solid currentColor;outline-offset:3px}}</style>
+<style id="batch8-readback">@media(max-width:768px){nav .navlinks:not(.open){visibility:hidden;box-shadow:none}nav .navlinks.open{visibility:visible}nav .hamburger{position:relative;z-index:61;min-width:44px;min-height:44px;align-items:center;justify-content:center}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -137,7 +151,7 @@
 <nav>
 <div class="wrap">
 <a class="logo" href="/">Auburn 24/7 <span>Plumbing</span></a>
-<button aria-expanded="false" aria-label="Open menu" class="hamburger"></button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 <div class="navlinks">
 <a href="/">Home</a>
 <div class="navdrop"><button aria-haspopup="true">Services <span class="caret">▾</span></button>
@@ -172,6 +186,8 @@
 <div>
 <div class="crumb"><a href="/">Home</a> / <a href="/plumbing-services/">Services</a> / Basement Waterproofing</div>
 <h1>Basement Waterproofing in Auburn, WA</h1>
+<div class="service-hero-early-call"><a href="tel:+12532755116">Call (253) 275-5116</a></div>
+<p class="service-hero-intake">When you call, tell us where the basement gets wet and whether it happens during rain or at other times.</p>
 <p>Heavy Pacific Northwest rainfall and Auburn's valley-floor groundwater put real, ongoing pressure on basements and crawlspaces. We assess the actual moisture path and fix it, not just paint over the symptom.</p>
 <div class="chips"><span class="chip">Interior &amp; exterior options</span><span class="chip">Sump pump integration</span></div>
 </div>
@@ -185,7 +201,10 @@
 <div class="sign"><h4>Musty Odor</h4><p>Often the first sign of moisture intrusion before visible water appears.</p></div>
 <div class="sign"><h4>Efflorescence on Walls</h4><p>White mineral deposits are a clear sign water is moving through the foundation.</p></div>
 </div>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Seeing water around the basement?</strong><p class="body-dispatch-text">Tell us where it shows up and whether it happens after rain or when fixtures run.</p></div><a class="body-dispatch-call" href="tel:+12532755116">Call (253) 275-5116</a></section>
 <div class="kick kick-block">Interior vs. Exterior Waterproofing</div>
+
+
 <h2 class="h2-sub">Matched to the Actual Water Path</h2>
 <p class="lede-block">Interior waterproofing, including drainage systems and a properly sized <a href="/sump-pump-installation-repair/">sump pump</a>, manages water once it's already entered the foundation area and is typically less disruptive and less expensive. Exterior waterproofing addresses the water before it reaches the foundation at all, which is more effective for a serious ongoing problem but involves excavation and a higher cost. We assess which approach actually fits your home's specific water path rather than defaulting to one option.</p>
 <div class="kick kick-block">Signs to Act On Now</div><h2 class="h2-sub">Before It Becomes a Bigger Repair</h2>
