@@ -141,6 +141,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 <style id="batch8-visual-fit">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .8rem}.service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid #fff;border-radius:.5rem;background:#3d384d;color:#fff;font:inherit;font-weight:750;line-height:1.25;text-decoration:none}.service-hero-early-call a:focus-visible{outline:3px solid currentColor;outline-offset:3px}}@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:768px){nav .navlinks:not(.open){visibility:hidden;box-shadow:none}nav .navlinks.open{visibility:visible}nav .hamburger{position:relative;z-index:61;min-width:44px;min-height:44px;align-items:center;justify-content:center}}@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -191,15 +196,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="herocall"><div class="lbl">Boiler Repair Line</div><div class="num">(253) 275-5116</div><a class="btn gold" href="tel:+12532755116">Call Now</a></div>
 </div></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
 <h2 id="leadsmart-intake-brand-title">Boiler name and symptom</h2>
 <p>Navien and Weil-McLain are examples of boiler brands. Report the name if you know it, where you see water and whether the problem affects one zone or the whole building. A label does not change the scope of the boiler service.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the boiler not heating as usual?</strong><p class="body-dispatch-text">Tell us if one zone or the whole building is affected and whether you see a leak.</p></div><a class="body-dispatch-call" href="tel:+12532755116">Call (253) 275-5116</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Common Boiler Issues in Older Auburn Homes</div><h2 class="h2-sub">Age and Sediment Both Play a Role</h2>
 <p class="lede-block">Boiler systems in Auburn's older housing stock often show reduced efficiency from years of mineral sediment circulating through the system, similar to the buildup we see in water heaters fed by the same local watershed. Uneven heating between rooms, a boiler that short-cycles on and off frequently, or unusual banging or kettling noises during operation are the most common signs something in the system needs attention.</p>
